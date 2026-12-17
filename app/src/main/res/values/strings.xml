@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">BusinessCardApp</string>
+    <string name="logo_de_android">Logo de Android</string>
+    <string name="nombre_autor">Hugo Muñoz Vallina</string>
+    <string name="puesto_autor">Android Developer</string>
+    <string name="telefono_autor">(+34) 666 111 666</string>
+    <string name="redes_autor">\@hugomunozvallina</string>
+    <string name="mail_autor">hugomunozvallina@gmail.com</string>
+</resources>
